@@ -98,8 +98,8 @@ static int gt_sym_rate_free_sm[] = {    -1, -1, -1,  0,  1,  2, -1, -1, -1,    /
 
 /* A-C: 0, A-G: 1, A-T: 2, C-G: 3, C-T: 4, G-T: 5, others: -1 (not optimize) */
 /*                               AA  CC  GG  TT  AC  AG  AT  CG  CT  GT         */
-static int gt_sym_rate_dna4[] = {    -1, -1, -1,  1,  1,  2, -1, -1, -1,  /* AA */
-                                         -1, -1,  1, -1, -1,  3,  4, -1,  /* CC */
+static int gt_sym_rate_dna4[] = {    -1, -1, -1,  0,  1,  2, -1, -1, -1,  /* AA */
+                                         -1, -1,  0, -1, -1,  3,  4, -1,  /* CC */
                                              -1, -1,  1, -1,  3, -1,  5,  /* GG */
                                                  -1, -1,  2, -1,  4,  5,  /* TT */
                                                       3,  4,  1,  2, -1,  /* AC */
